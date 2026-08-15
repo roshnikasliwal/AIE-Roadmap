@@ -9,6 +9,10 @@ on:
       - README.md
       - LICENSE
 
+  schedule:
+    # 1:00 AM IST = 19:30 UTC the previous day
+    - cron: "30 19 * * *"
+
   # Allows you to run this workflow manually from the Actions tab
   workflow_dispatch:
 
