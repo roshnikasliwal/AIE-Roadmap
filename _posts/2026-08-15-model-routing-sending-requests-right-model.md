@@ -95,4 +95,4 @@ Apply June's cost-quality comparison methodology directly to the router as a who
 
 ---
 
-*Part of the [AI Infrastructure series]({{ site.baseurl }}/tags/ai-infra-series/) — next: [fallback strategies when a model provider goes down]({{ site.baseurl }}/posts/fallback-strategies-provider-outage/), building directly on this router.*
+*Part of the [AI Infrastructure series]({{ site.baseurl }}/tags/ai-infra-series/) — next: fallback strategies when a model provider goes down, building directly on this router.*
