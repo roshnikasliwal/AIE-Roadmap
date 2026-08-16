@@ -80,4 +80,4 @@ Build red-team test cases where the injection payload is embedded in a document,
 
 ---
 
-*Part of the [AI Security series]({{ site.baseurl }}/tags/ai-security-series/) — next: [jailbreaking techniques]({{ site.baseurl }}/posts/jailbreaking-techniques-why-they-work/) and why they remain effective despite provider mitigations.*
+*Part of the [AI Security series]({{ site.baseurl }}/tags/ai-security-series/) — next: jailbreaking techniques and why they remain effective despite provider mitigations.*

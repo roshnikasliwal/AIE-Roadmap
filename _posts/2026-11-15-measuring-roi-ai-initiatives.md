@@ -93,4 +93,4 @@ A rigorous ROI measurement should be genuinely capable of concluding "this isn't
 
 ---
 
-*Part of the [Cloud AI Platforms & Business of AI series]({{ site.baseurl }}/tags/cloud-business-series/) — next: [AI product management]({{ site.baseurl }}/posts/ai-product-management-probabilistic-systems/), writing specs for the systems this ROI math applies to.*
+*Part of the [Cloud AI Platforms & Business of AI series]({{ site.baseurl }}/tags/cloud-business-series/) — next: AI product management, writing specs for the systems this ROI math applies to.*

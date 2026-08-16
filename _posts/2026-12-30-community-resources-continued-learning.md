@@ -86,4 +86,4 @@ Beyond the direct learning value, sustained community engagement is frequently h
 
 ---
 
-*Part of the [Career series]({{ site.baseurl }}/tags/career-series/) — the final post tomorrow: [AI Engineer Roadmap Complete: What You've Built This Year]({{ site.baseurl }}/posts/ai-engineer-roadmap-complete-what-youve-built/).*
+*Part of the [Career series]({{ site.baseurl }}/tags/career-series/) — the final post tomorrow: AI Engineer Roadmap Complete: What You've Built This Year.*

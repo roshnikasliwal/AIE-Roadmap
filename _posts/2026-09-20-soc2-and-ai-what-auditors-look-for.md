@@ -90,4 +90,4 @@ SOC 2 readiness for an AI product is meaningfully easier when the practices from
 
 ---
 
-*Part of the [AI Security series]({{ site.baseurl }}/tags/ai-security-series/) — next: [the EU AI Act]({{ site.baseurl }}/posts/eu-ai-act-what-engineers-need-to-know/), a newer regulatory framework specifically targeting AI systems.*
+*Part of the [AI Security series]({{ site.baseurl }}/tags/ai-security-series/) — next: the EU AI Act, a newer regulatory framework specifically targeting AI systems.*

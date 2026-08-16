@@ -98,4 +98,4 @@ Extend June's RAG evaluation (recall@k, faithfulness) with infrastructure-specif
 
 ---
 
-*Part of the [AI Infrastructure series]({{ site.baseurl }}/tags/ai-infra-series/) — closing tomorrow with [a reference architecture for production AI infrastructure]({{ site.baseurl }}/posts/reference-architecture-production-ai-infrastructure/) tying the whole month together.*
+*Part of the [AI Infrastructure series]({{ site.baseurl }}/tags/ai-infra-series/) — closing tomorrow with a reference architecture for production AI infrastructure tying the whole month together.*

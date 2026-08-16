@@ -102,4 +102,4 @@ This pipeline is the direct technical implementation underlying the GDPR and HIP
 
 ---
 
-*Part of the [AI Security series]({{ site.baseurl }}/tags/ai-security-series/) — next: [guardrails frameworks compared]({{ site.baseurl }}/posts/guardrails-frameworks-compared/), for teams wanting a packaged solution rather than hand-rolled detection like this.*
+*Part of the [AI Security series]({{ site.baseurl }}/tags/ai-security-series/) — next: guardrails frameworks compared, for teams wanting a packaged solution rather than hand-rolled detection like this.*

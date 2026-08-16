@@ -97,4 +97,4 @@ Logging everything in full detail forever isn't free or necessarily desirable �
 
 ---
 
-*Part of the [AI Security series]({{ site.baseurl }}/tags/ai-security-series/) — next: [data retention and deletion policies]({{ site.baseurl }}/posts/data-retention-deletion-policies-llm/), determining how long this and every other data store should actually keep data.*
+*Part of the [AI Security series]({{ site.baseurl }}/tags/ai-security-series/) — next: data retention and deletion policies, determining how long this and every other data store should actually keep data.*

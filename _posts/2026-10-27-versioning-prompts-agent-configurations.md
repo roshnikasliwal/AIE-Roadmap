@@ -113,4 +113,4 @@ config_version_metadata = {
 
 ---
 
-*Part of the [Agentic Framework Deep Dives series]({{ site.baseurl }}/tags/deep-dive-series/) — next: [feature flags for agentic behavior]({{ site.baseurl }}/posts/feature-flags-agentic-behavior/), a complementary runtime control mechanism.*
+*Part of the [Agentic Framework Deep Dives series]({{ site.baseurl }}/tags/deep-dive-series/) — next: feature flags for agentic behavior, a complementary runtime control mechanism.*

@@ -83,4 +83,4 @@ Build a golden set specifically containing both local (specific-fact) and global
 
 ---
 
-*Part of the [Agentic Framework Deep Dives series]({{ site.baseurl }}/tags/deep-dive-series/) — next: [building a planner-executor agent architecture]({{ site.baseurl }}/posts/planner-executor-agent-architecture/), a different structural pattern from this month's memory focus.*
+*Part of the [Agentic Framework Deep Dives series]({{ site.baseurl }}/tags/deep-dive-series/) — next: building a planner-executor agent architecture, a different structural pattern from this month's memory focus.*

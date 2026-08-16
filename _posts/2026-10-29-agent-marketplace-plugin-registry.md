@@ -96,4 +96,4 @@ Notifying every team currently using an entry (trackable via the usage log above
 
 ---
 
-*Part of the [Agentic Framework Deep Dives series]({{ site.baseurl }}/tags/deep-dive-series/) — next: [comparing agentic frameworks on a real benchmark task]({{ site.baseurl }}/posts/comparing-frameworks-real-benchmark/), putting everything from April and this month to an empirical test.*
+*Part of the [Agentic Framework Deep Dives series]({{ site.baseurl }}/tags/deep-dive-series/) — next: comparing agentic frameworks on a real benchmark task, putting everything from April and this month to an empirical test.*

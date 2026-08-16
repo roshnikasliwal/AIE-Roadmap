@@ -100,4 +100,4 @@ When a demo is no longer worth maintaining (an old capstone superseded by newer 
 
 ---
 
-*Part of the [Career series]({{ site.baseurl }}/tags/career-series/) — next: [writing a case study about your capstone project]({{ site.baseurl }}/posts/case-study-capstone-project-writing/).*
+*Part of the [Career series]({{ site.baseurl }}/tags/career-series/) — next: writing a case study about your capstone project.*

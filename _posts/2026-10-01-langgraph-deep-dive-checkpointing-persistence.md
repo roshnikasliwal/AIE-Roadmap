@@ -113,4 +113,4 @@ Testing recovery explicitly — not just assuming a checkpointer works because i
 
 ---
 
-*Part of the [Agentic Framework Deep Dives series]({{ site.baseurl }}/tags/deep-dive-series/) — following September's [AI Security series]({{ site.baseurl }}/tags/ai-security-series/). Next: [subgraphs and multi-agent graphs]({{ site.baseurl }}/posts/langgraph-deep-dive-subgraphs-multi-agent/).*
+*Part of the [Agentic Framework Deep Dives series]({{ site.baseurl }}/tags/deep-dive-series/) — following September's [AI Security series]({{ site.baseurl }}/tags/ai-security-series/). Next: subgraphs and multi-agent graphs.*

@@ -96,4 +96,4 @@ For organizations in regulated industries (echoing May's domain adaptation post)
 
 ---
 
-*Part of the [AI Infrastructure series]({{ site.baseurl }}/tags/ai-infra-series/) — next: [scaling RAG infrastructure to millions of documents]({{ site.baseurl }}/posts/scaling-rag-millions-documents/), a specific large-scale infrastructure challenge.*
+*Part of the [AI Infrastructure series]({{ site.baseurl }}/tags/ai-infra-series/) — next: scaling RAG infrastructure to millions of documents, a specific large-scale infrastructure challenge.*

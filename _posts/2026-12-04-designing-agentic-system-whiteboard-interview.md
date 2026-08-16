@@ -81,4 +81,4 @@ Rehearse this exact prompt shape — "design a system that can autonomously do X
 
 ---
 
-*Part of the [Career series]({{ site.baseurl }}/tags/career-series/) — next: [common AI engineering interview questions]({{ site.baseurl }}/posts/common-ai-engineering-interview-questions/) and how to answer them.*
+*Part of the [Career series]({{ site.baseurl }}/tags/career-series/) — next: common AI engineering interview questions and how to answer them.*

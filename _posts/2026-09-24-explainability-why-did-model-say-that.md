@@ -85,4 +85,4 @@ For most product use cases, surfacing citations and a brief reasoning summary �
 
 ---
 
-*Part of the [AI Security series]({{ site.baseurl }}/tags/ai-security-series/) — next: [audit logging for compliance]({{ site.baseurl }}/posts/audit-logging-compliance-ai-systems/), the record-keeping layer underlying every compliance framework this month has covered.*
+*Part of the [AI Security series]({{ site.baseurl }}/tags/ai-security-series/) — next: audit logging for compliance, the record-keeping layer underlying every compliance framework this month has covered.*

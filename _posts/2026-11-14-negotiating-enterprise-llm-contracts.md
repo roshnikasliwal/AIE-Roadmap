@@ -91,4 +91,4 @@ Treat contract renewal as a full re-negotiation opportunity, not a rubber-stamp 
 
 ---
 
-*Part of the [Cloud AI Platforms & Business of AI series]({{ site.baseurl }}/tags/cloud-business-series/) — next: [measuring ROI on AI initiatives]({{ site.baseurl }}/posts/measuring-roi-ai-initiatives/), justifying the investment this contract represents.*
+*Part of the [Cloud AI Platforms & Business of AI series]({{ site.baseurl }}/tags/cloud-business-series/) — next: measuring ROI on AI initiatives, justifying the investment this contract represents.*

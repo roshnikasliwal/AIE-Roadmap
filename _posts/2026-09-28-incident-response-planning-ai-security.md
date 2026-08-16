@@ -95,4 +95,4 @@ Every confirmed security incident should produce, at minimum, a new red-team tes
 
 ---
 
-*Part of the [AI Security series]({{ site.baseurl }}/tags/ai-security-series/) — next: [building an AI governance committee]({{ site.baseurl }}/posts/ai-governance-committee-review-process/), the organizational structure overseeing all of this month's practices.*
+*Part of the [AI Security series]({{ site.baseurl }}/tags/ai-security-series/) — next: building an AI governance committee, the organizational structure overseeing all of this month's practices.*

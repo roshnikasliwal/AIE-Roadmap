@@ -107,4 +107,4 @@ Combining streaming across three distinct subsystems (STT, reasoning, TTS) with 
 
 ---
 
-*Part of the [Career series]({{ site.baseurl }}/tags/career-series/) — next: [Capstone 7: a document AI pipeline]({{ site.baseurl }}/posts/capstone-7-document-ai-pipeline/).*
+*Part of the [Career series]({{ site.baseurl }}/tags/career-series/) — next: Capstone 7: a document AI pipeline.*

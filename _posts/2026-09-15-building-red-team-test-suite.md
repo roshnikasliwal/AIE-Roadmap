@@ -101,4 +101,4 @@ The single most common failure mode for a red-team test suite is building it onc
 
 ---
 
-*Part of the [AI Security series]({{ site.baseurl }}/tags/ai-security-series/) — next: [access control and authentication for AI applications]({{ site.baseurl }}/posts/access-control-authentication-ai-applications/), a foundational security layer this month has assumed but not yet covered directly.*
+*Part of the [AI Security series]({{ site.baseurl }}/tags/ai-security-series/) — next: access control and authentication for AI applications, a foundational security layer this month has assumed but not yet covered directly.*

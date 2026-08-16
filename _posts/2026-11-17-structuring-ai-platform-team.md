@@ -75,4 +75,4 @@ For a small organization with one or two product teams building AI features, a d
 
 ---
 
-*Part of the [Cloud AI Platforms & Business of AI series]({{ site.baseurl }}/tags/cloud-business-series/) — next: [AI Engineer vs ML Engineer vs Data Scientist]({{ site.baseurl }}/posts/ai-engineer-ml-engineer-data-scientist-teams/), the role composition within and around this team structure.*
+*Part of the [Cloud AI Platforms & Business of AI series]({{ site.baseurl }}/tags/cloud-business-series/) — next: AI Engineer vs ML Engineer vs Data Scientist, the role composition within and around this team structure.*

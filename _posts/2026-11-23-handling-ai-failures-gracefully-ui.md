@@ -95,4 +95,4 @@ Applying June's human-evaluation discipline specifically to failure-state compre
 
 ---
 
-*Part of the [Cloud AI Platforms & Business of AI series]({{ site.baseurl }}/tags/cloud-business-series/) — next: [internal AI tools]({{ site.baseurl }}/posts/internal-ai-tools-building-for-company/), building for your own company as the "user."*
+*Part of the [Cloud AI Platforms & Business of AI series]({{ site.baseurl }}/tags/cloud-business-series/) — next: internal AI tools, building for your own company as the "user."*

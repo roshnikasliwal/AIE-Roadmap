@@ -88,4 +88,4 @@ A monthly cost report nobody reads doesn't change behavior. Feed attribution dat
 
 ---
 
-*Part of the [AI Infrastructure series]({{ site.baseurl }}/tags/ai-infra-series/) — next: [speculative decoding]({{ site.baseurl }}/posts/speculative-decoding-reducing-latency/), a technical latency optimization independent of the cost/organizational focus of the last two posts.*
+*Part of the [AI Infrastructure series]({{ site.baseurl }}/tags/ai-infra-series/) — next: speculative decoding, a technical latency optimization independent of the cost/organizational focus of the last two posts.*

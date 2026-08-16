@@ -90,4 +90,4 @@ Never reuse production credentials in development or CI environments where red-t
 
 ---
 
-*Part of the [AI Security series]({{ site.baseurl }}/tags/ai-security-series/) — next, moving from technical security to compliance: [GDPR considerations for AI applications]({{ site.baseurl }}/posts/gdpr-considerations-ai-applications/).*
+*Part of the [AI Security series]({{ site.baseurl }}/tags/ai-security-series/) — next, moving from technical security to compliance: GDPR considerations for AI applications.*

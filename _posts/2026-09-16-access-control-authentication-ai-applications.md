@@ -91,4 +91,4 @@ Extend June's observability dashboards with access-pattern monitoring — a user
 
 ---
 
-*Part of the [AI Security series]({{ site.baseurl }}/tags/ai-security-series/) — next: [secrets management in agentic tool configurations]({{ site.baseurl }}/posts/secrets-management-agentic-tools/), protecting the credentials tools themselves depend on.*
+*Part of the [AI Security series]({{ site.baseurl }}/tags/ai-security-series/) — next: secrets management in agentic tool configurations, protecting the credentials tools themselves depend on.*

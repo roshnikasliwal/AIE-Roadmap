@@ -119,4 +119,4 @@ Planner-executor earns its complexity for genuinely long-horizon, multi-step goa
 
 ---
 
-*Part of the [Agentic Framework Deep Dives series]({{ site.baseurl }}/tags/deep-dive-series/) — next: [reflection and self-critique loops]({{ site.baseurl }}/posts/reflection-self-critique-loops-agents/), a complementary pattern for improving execution quality.*
+*Part of the [Agentic Framework Deep Dives series]({{ site.baseurl }}/tags/deep-dive-series/) — next: reflection and self-critique loops, a complementary pattern for improving execution quality.*

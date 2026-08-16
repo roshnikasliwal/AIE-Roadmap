@@ -89,4 +89,4 @@ Tomorrow's post builds this into a maintained, versioned test suite — the conc
 
 ---
 
-*Part of the [AI Security series]({{ site.baseurl }}/tags/ai-security-series/) — next: [building a red team test suite]({{ site.baseurl }}/posts/building-red-team-test-suite/) as a maintained, CI-integrated artifact.*
+*Part of the [AI Security series]({{ site.baseurl }}/tags/ai-security-series/) — next: building a red team test suite as a maintained, CI-integrated artifact.*

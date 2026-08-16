@@ -102,4 +102,4 @@ The same accuracy-per-dollar evaluation from Tree of Thoughts applies here direc
 
 ---
 
-*Part of the [Agentic Framework Deep Dives series]({{ site.baseurl }}/tags/deep-dive-series/) — next: [orchestrating agents across microservices]({{ site.baseurl }}/posts/orchestrating-agents-across-microservices/), a deployment-architecture concern.*
+*Part of the [Agentic Framework Deep Dives series]({{ site.baseurl }}/tags/deep-dive-series/) — next: orchestrating agents across microservices, a deployment-architecture concern.*

@@ -89,4 +89,4 @@ For most practicing AI engineers, well-written practitioner blog posts and frame
 
 ---
 
-*Part of the [Career series]({{ site.baseurl }}/tags/career-series/) — next: [building a personal knowledge base of AI techniques]({{ site.baseurl }}/posts/personal-knowledge-base-ai-techniques/), where this reading practice's notes actually go.*
+*Part of the [Career series]({{ site.baseurl }}/tags/career-series/) — next: building a personal knowledge base of AI techniques, where this reading practice's notes actually go.*

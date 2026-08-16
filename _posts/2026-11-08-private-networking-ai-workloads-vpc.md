@@ -105,4 +105,4 @@ Private endpoints have real cost (typically hourly plus data processing charges)
 
 ---
 
-*Part of the [Cloud AI Platforms & Business of AI series]({{ site.baseurl }}/tags/cloud-business-series/) — next: [managed vector databases compared]({{ site.baseurl }}/posts/managed-vector-databases-compared/), extending March's comparison with cloud-native managed options.*
+*Part of the [Cloud AI Platforms & Business of AI series]({{ site.baseurl }}/tags/cloud-business-series/) — next: managed vector databases compared, extending March's comparison with cloud-native managed options.*

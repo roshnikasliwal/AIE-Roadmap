@@ -91,4 +91,4 @@ Beyond the specific technical content, this interview format assesses whether a 
 
 ---
 
-*Part of the [Career series]({{ site.baseurl }}/tags/career-series/) — next: [designing a RAG system in a whiteboard interview]({{ site.baseurl }}/posts/designing-rag-system-whiteboard-interview/), a worked example of this format.*
+*Part of the [Career series]({{ site.baseurl }}/tags/career-series/) — next: designing a RAG system in a whiteboard interview, a worked example of this format.*

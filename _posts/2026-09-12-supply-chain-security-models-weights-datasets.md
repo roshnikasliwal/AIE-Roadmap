@@ -95,4 +95,4 @@ AI supply chain security tooling and standards are considerably less mature than
 
 ---
 
-*Part of the [AI Security series]({{ site.baseurl }}/tags/ai-security-series/) — next: [model poisoning and backdoor attacks explained]({{ site.baseurl }}/posts/model-poisoning-backdoor-attacks/), the specific threat this supply chain scrutiny defends against.*
+*Part of the [AI Security series]({{ site.baseurl }}/tags/ai-security-series/) — next: model poisoning and backdoor attacks explained, the specific threat this supply chain scrutiny defends against.*

@@ -98,4 +98,4 @@ The real value of this post isn't "framework X wins" — it's a repeatable metho
 
 ---
 
-*Part of the [Agentic Framework Deep Dives series]({{ site.baseurl }}/tags/deep-dive-series/) — closing tomorrow with [a complete custom agent framework built from scratch]({{ site.baseurl }}/posts/complete-custom-agent-framework-scratch/), synthesizing this month's deep dives into first principles.*
+*Part of the [Agentic Framework Deep Dives series]({{ site.baseurl }}/tags/deep-dive-series/) — closing tomorrow with a complete custom agent framework built from scratch, synthesizing this month's deep dives into first principles.*

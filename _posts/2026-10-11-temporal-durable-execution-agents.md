@@ -96,4 +96,4 @@ These aren't mutually exclusive — a Temporal workflow orchestrating the long-r
 
 ---
 
-*Part of the [Agentic Framework Deep Dives series]({{ site.baseurl }}/tags/deep-dive-series/) — next: [event-driven agent architectures]({{ site.baseurl }}/posts/event-driven-agent-architectures-message-queues/), another approach to decoupling agent components.*
+*Part of the [Agentic Framework Deep Dives series]({{ site.baseurl }}/tags/deep-dive-series/) — next: event-driven agent architectures, another approach to decoupling agent components.*

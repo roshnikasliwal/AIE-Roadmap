@@ -95,4 +95,4 @@ For any freelance work handling client data, apply September's compliance discip
 
 ---
 
-*Part of the [Career series]({{ site.baseurl }}/tags/career-series/) — next: [staying current without burning out]({{ site.baseurl }}/posts/staying-current-ai-research-without-burnout/).*
+*Part of the [Career series]({{ site.baseurl }}/tags/career-series/) — next: staying current without burning out.*

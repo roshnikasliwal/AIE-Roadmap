@@ -99,4 +99,4 @@ Most portfolios show applications built *using* AI. A published MCP server demon
 
 ---
 
-*Part of the [Career series]({{ site.baseurl }}/tags/career-series/) — next: [Capstone 4: a fine-tuned domain model]({{ site.baseurl }}/posts/capstone-4-fine-tuned-domain-model/).*
+*Part of the [Career series]({{ site.baseurl }}/tags/career-series/) — next: Capstone 4: a fine-tuned domain model.*

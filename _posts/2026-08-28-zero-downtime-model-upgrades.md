@@ -81,4 +81,4 @@ Everything above applies symmetrically to rollback — a rollback triggered by a
 
 ---
 
-*Part of the [AI Infrastructure series]({{ site.baseurl }}/tags/ai-infra-series/) — next: [building an internal model catalog and registry]({{ site.baseurl }}/posts/internal-model-catalog-registry/), tracking every version this upgrade discipline manages.*
+*Part of the [AI Infrastructure series]({{ site.baseurl }}/tags/ai-infra-series/) — next: building an internal model catalog and registry, tracking every version this upgrade discipline manages.*

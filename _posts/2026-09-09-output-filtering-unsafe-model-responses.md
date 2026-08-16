@@ -101,4 +101,4 @@ Track filter trigger rate as a production metric (June's dashboard pattern) — 
 
 ---
 
-*Part of the [AI Security series]({{ site.baseurl }}/tags/ai-security-series/) — next: [securing tool use with least privilege]({{ site.baseurl }}/posts/securing-tool-use-least-privilege-agents/), the design-time defense underlying everything filtering catches after the fact.*
+*Part of the [AI Security series]({{ site.baseurl }}/tags/ai-security-series/) — next: securing tool use with least privilege, the design-time defense underlying everything filtering catches after the fact.*

@@ -100,4 +100,4 @@ This project directly demonstrates the agentic-system design skills December 4's
 
 ---
 
-*Part of the [Career series]({{ site.baseurl }}/tags/career-series/) — next: [Capstone 3: an MCP server for your own tools]({{ site.baseurl }}/posts/capstone-3-mcp-server-own-tools/).*
+*Part of the [Career series]({{ site.baseurl }}/tags/career-series/) — next: Capstone 3: an MCP server for your own tools.*

@@ -85,4 +85,4 @@ These four case studies — RAG migration, support automation, code review, voic
 
 ---
 
-*Part of the [Cloud AI Platforms & Business of AI series]({{ site.baseurl }}/tags/cloud-business-series/) — next: [a vendor evaluation checklist for AI tooling]({{ site.baseurl }}/posts/vendor-evaluation-checklist-ai-tooling/), consolidating this month's vendor-decision content.*
+*Part of the [Cloud AI Platforms & Business of AI series]({{ site.baseurl }}/tags/cloud-business-series/) — next: a vendor evaluation checklist for AI tooling, consolidating this month's vendor-decision content.*

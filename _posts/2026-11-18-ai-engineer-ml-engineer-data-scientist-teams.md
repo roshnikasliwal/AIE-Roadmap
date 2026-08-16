@@ -88,4 +88,4 @@ An interview loop that only tests ML theory will systematically miss strong AI e
 
 ---
 
-*Part of the [Cloud AI Platforms & Business of AI series]({{ site.baseurl }}/tags/cloud-business-series/) — next: [onboarding engineers into an existing AI codebase]({{ site.baseurl }}/posts/onboarding-engineers-ai-codebase/), once the team is hired.*
+*Part of the [Cloud AI Platforms & Business of AI series]({{ site.baseurl }}/tags/cloud-business-series/) — next: onboarding engineers into an existing AI codebase, once the team is hired.*

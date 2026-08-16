@@ -101,4 +101,4 @@ Most portfolios demonstrate building features. This one demonstrates the operati
 
 ---
 
-*Part of the [Career series]({{ site.baseurl }}/tags/career-series/) — next: [Capstone 6: a voice-enabled support agent]({{ site.baseurl }}/posts/capstone-6-voice-enabled-support-agent/).*
+*Part of the [Career series]({{ site.baseurl }}/tags/career-series/) — next: Capstone 6: a voice-enabled support agent.*

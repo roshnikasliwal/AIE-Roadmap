@@ -80,4 +80,4 @@ The next two posts go deeper into building and querying knowledge graphs specifi
 
 ---
 
-*Part of the [Agentic Framework Deep Dives series]({{ site.baseurl }}/tags/deep-dive-series/) — next: [knowledge graphs for agent reasoning]({{ site.baseurl }}/posts/knowledge-graphs-agent-reasoning/).*
+*Part of the [Agentic Framework Deep Dives series]({{ site.baseurl }}/tags/deep-dive-series/) — next: knowledge graphs for agent reasoning.*

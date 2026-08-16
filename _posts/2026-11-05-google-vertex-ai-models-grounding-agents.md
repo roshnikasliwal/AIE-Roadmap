@@ -103,4 +103,4 @@ Vertex's strongest fit is for organizations already on GCP, wanting live web gro
 
 ---
 
-*Part of the [Cloud AI Platforms & Business of AI series]({{ site.baseurl }}/tags/cloud-business-series/) — next: [comparing Bedrock, Azure OpenAI, and Vertex AI]({{ site.baseurl }}/posts/comparing-bedrock-azure-vertex/) directly.*
+*Part of the [Cloud AI Platforms & Business of AI series]({{ site.baseurl }}/tags/cloud-business-series/) — next: comparing Bedrock, Azure OpenAI, and Vertex AI directly.*

@@ -106,4 +106,4 @@ Over-decomposing into subagents that are trivially small adds coordination overh
 
 ---
 
-*Part of the [Agentic Framework Deep Dives series]({{ site.baseurl }}/tags/deep-dive-series/) — next: [designing idempotent tools for safe retries]({{ site.baseurl }}/posts/idempotent-tools-safe-retries/), a property every subagent's tools need for the retry logic covered throughout this month.*
+*Part of the [Agentic Framework Deep Dives series]({{ site.baseurl }}/tags/deep-dive-series/) — next: designing idempotent tools for safe retries, a property every subagent's tools need for the retry logic covered throughout this month.*

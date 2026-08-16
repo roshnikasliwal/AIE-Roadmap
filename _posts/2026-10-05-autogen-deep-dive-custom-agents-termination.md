@@ -112,4 +112,4 @@ Reach for subclassing `ConversableAgent` when you need behavior that genuinely c
 
 ---
 
-*Part of the [Agentic Framework Deep Dives series]({{ site.baseurl }}/tags/deep-dive-series/) — next: [AutoGen code execution environments]({{ site.baseurl }}/posts/autogen-code-execution-environments/) in depth.*
+*Part of the [Agentic Framework Deep Dives series]({{ site.baseurl }}/tags/deep-dive-series/) — next: AutoGen code execution environments in depth.*

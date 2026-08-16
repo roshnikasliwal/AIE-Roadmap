@@ -84,4 +84,4 @@ Beyond the immediate value to your mentee, a track record of mentoring is itself
 
 ---
 
-*Part of the [Career series]({{ site.baseurl }}/tags/career-series/) — next: [common mistakes new AI engineers make]({{ site.baseurl }}/posts/common-mistakes-new-ai-engineers/), a resource this mentoring practice can draw on directly.*
+*Part of the [Career series]({{ site.baseurl }}/tags/career-series/) — next: common mistakes new AI engineers make, a resource this mentoring practice can draw on directly.*

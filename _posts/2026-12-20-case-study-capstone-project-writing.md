@@ -104,4 +104,4 @@ Writing this case study for even a few of December's eight capstones, following 
 
 ---
 
-*Part of the [Career series]({{ site.baseurl }}/tags/career-series/) — next: [freelancing as an AI engineer]({{ site.baseurl }}/posts/freelancing-ai-engineer-first-clients/), an alternative path this portfolio work also supports.*
+*Part of the [Career series]({{ site.baseurl }}/tags/career-series/) — next: freelancing as an AI engineer, an alternative path this portfolio work also supports.*

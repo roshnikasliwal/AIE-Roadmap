@@ -87,4 +87,4 @@ If a managed feature (Vertex's grounding, Bedrock's IAM-native security model) d
 
 ---
 
-*Part of the [Cloud AI Platforms & Business of AI series]({{ site.baseurl }}/tags/cloud-business-series/) — next: [private networking for AI workloads]({{ site.baseurl }}/posts/private-networking-ai-workloads-vpc/), a security and compliance concern across any of these platforms.*
+*Part of the [Cloud AI Platforms & Business of AI series]({{ site.baseurl }}/tags/cloud-business-series/) — next: private networking for AI workloads, a security and compliance concern across any of these platforms.*

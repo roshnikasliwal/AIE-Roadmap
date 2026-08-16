@@ -119,4 +119,4 @@ Every plugin function is a plain, testable Python function once you look past th
 
 ---
 
-*Part of the [Agentic Framework Deep Dives series]({{ site.baseurl }}/tags/deep-dive-series/) — next: [Haystack deep dive on production pipelines]({{ site.baseurl }}/posts/haystack-deep-dive-production-pipelines/), a framework not yet covered in this roadmap.*
+*Part of the [Agentic Framework Deep Dives series]({{ site.baseurl }}/tags/deep-dive-series/) — next: Haystack deep dive on production pipelines, a framework not yet covered in this roadmap.*

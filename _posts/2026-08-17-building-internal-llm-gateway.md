@@ -90,4 +90,4 @@ The gateway is now a critical, shared piece of infrastructure — apply every re
 
 ---
 
-*Part of the [AI Infrastructure series]({{ site.baseurl }}/tags/ai-infra-series/) — next: [token budget management across a multi-team organization]({{ site.baseurl }}/posts/token-budget-management-multi-team/), building directly on the gateway's team configuration.*
+*Part of the [AI Infrastructure series]({{ site.baseurl }}/tags/ai-infra-series/) — next: token budget management across a multi-team organization, building directly on the gateway's team configuration.*

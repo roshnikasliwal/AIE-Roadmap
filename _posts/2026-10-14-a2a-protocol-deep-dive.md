@@ -108,4 +108,4 @@ Mocking the remote agent's responses (rather than depending on a live partner se
 
 ---
 
-*Part of the [Agentic Framework Deep Dives series]({{ site.baseurl }}/tags/deep-dive-series/) — next: [MCP advanced patterns]({{ site.baseurl }}/posts/mcp-advanced-patterns-resources-prompts/), resources and prompts beyond basic tool calls.*
+*Part of the [Agentic Framework Deep Dives series]({{ site.baseurl }}/tags/deep-dive-series/) — next: MCP advanced patterns, resources and prompts beyond basic tool calls.*

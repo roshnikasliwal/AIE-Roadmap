@@ -102,4 +102,4 @@ Reflection composes naturally with planner-executor (reflect on each completed s
 
 ---
 
-*Part of the [Agentic Framework Deep Dives series]({{ site.baseurl }}/tags/deep-dive-series/) — next: [Tree of Thoughts and beam search]({{ site.baseurl }}/posts/tree-of-thoughts-beam-search-reasoning/), exploring multiple reasoning paths rather than reflecting on one.*
+*Part of the [Agentic Framework Deep Dives series]({{ site.baseurl }}/tags/deep-dive-series/) — next: Tree of Thoughts and beam search, exploring multiple reasoning paths rather than reflecting on one.*

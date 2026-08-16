@@ -79,4 +79,4 @@ A model shipped inside a mobile app is extractable by a sufficiently motivated p
 
 ---
 
-*Part of the [AI Infrastructure series]({{ site.baseurl }}/tags/ai-infra-series/) — next, back to server-side concerns: [containerizing LLM applications for production]({{ site.baseurl }}/posts/containerizing-llm-applications-production/).*
+*Part of the [AI Infrastructure series]({{ site.baseurl }}/tags/ai-infra-series/) — next, back to server-side concerns: containerizing LLM applications for production.*

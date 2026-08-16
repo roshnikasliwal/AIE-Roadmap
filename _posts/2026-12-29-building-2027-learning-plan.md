@@ -95,4 +95,4 @@ A learning plan is itself something to iterate on — the same continuous-improv
 
 ---
 
-*Part of the [Career series]({{ site.baseurl }}/tags/career-series/) — next: [community and resources for continued learning]({{ site.baseurl }}/posts/community-resources-continued-learning/).*
+*Part of the [Career series]({{ site.baseurl }}/tags/career-series/) — next: community and resources for continued learning.*

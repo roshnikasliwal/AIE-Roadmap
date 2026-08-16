@@ -87,4 +87,4 @@ A successful internal tool sometimes reveals genuine external product potential 
 
 ---
 
-*Part of the [Cloud AI Platforms & Business of AI series]({{ site.baseurl }}/tags/cloud-business-series/) — next, four case studies applying this whole roadmap concretely, starting with [migrating a legacy search feature to RAG]({{ site.baseurl }}/posts/case-study-legacy-search-to-rag/).*
+*Part of the [Cloud AI Platforms & Business of AI series]({{ site.baseurl }}/tags/cloud-business-series/) — next, four case studies applying this whole roadmap concretely, starting with migrating a legacy search feature to RAG.*

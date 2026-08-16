@@ -92,4 +92,4 @@ Pricing also signals product positioning — usage-based pricing can feel more "
 
 ---
 
-*Part of the [Cloud AI Platforms & Business of AI series]({{ site.baseurl }}/tags/cloud-business-series/) — next: [build vs buy]({{ site.baseurl }}/posts/build-vs-buy-vendor-in-house/), a decision this cost/pricing framework directly informs.*
+*Part of the [Cloud AI Platforms & Business of AI series]({{ site.baseurl }}/tags/cloud-business-series/) — next: build vs buy, a decision this cost/pricing framework directly informs.*

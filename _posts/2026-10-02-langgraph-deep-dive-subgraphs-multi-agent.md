@@ -101,4 +101,4 @@ For a genuinely simple agent, a flat graph is easier to reason about than the ad
 
 ---
 
-*Part of the [Agentic Framework Deep Dives series]({{ site.baseurl }}/tags/deep-dive-series/) — next: [CrewAI deep dive on custom tools and memory backends]({{ site.baseurl }}/posts/crewai-deep-dive-custom-tools-memory/).*
+*Part of the [Agentic Framework Deep Dives series]({{ site.baseurl }}/tags/deep-dive-series/) — next: CrewAI deep dive on custom tools and memory backends.*

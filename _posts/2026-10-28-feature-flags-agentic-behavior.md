@@ -95,4 +95,4 @@ A flag that's been at 100% rollout for months without being cleaned up into the 
 
 ---
 
-*Part of the [Agentic Framework Deep Dives series]({{ site.baseurl }}/tags/deep-dive-series/) — next: [building an agent marketplace or plugin registry]({{ site.baseurl }}/posts/agent-marketplace-plugin-registry/), for organizations with many reusable agent capabilities.*
+*Part of the [Agentic Framework Deep Dives series]({{ site.baseurl }}/tags/deep-dive-series/) — next: building an agent marketplace or plugin registry, for organizations with many reusable agent capabilities.*

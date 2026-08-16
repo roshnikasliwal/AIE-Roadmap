@@ -87,4 +87,4 @@ Default to whichever platform matches your organization's existing cloud investm
 
 ---
 
-*Part of the [Cloud AI Platforms & Business of AI series]({{ site.baseurl }}/tags/cloud-business-series/) — next: [multi-cloud AI strategy]({{ site.baseurl }}/posts/multi-cloud-ai-strategy-vendor-lock-in/), building on this comparison's lock-in discussion.*
+*Part of the [Cloud AI Platforms & Business of AI series]({{ site.baseurl }}/tags/cloud-business-series/) — next: multi-cloud AI strategy, building on this comparison's lock-in discussion.*

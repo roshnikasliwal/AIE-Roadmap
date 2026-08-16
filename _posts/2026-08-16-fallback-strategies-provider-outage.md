@@ -107,4 +107,4 @@ When operating in a fallback or degraded state, make that state visible where ap
 
 ---
 
-*Part of the [AI Infrastructure series]({{ site.baseurl }}/tags/ai-infra-series/) — next: [building an internal LLM gateway]({{ site.baseurl }}/posts/building-internal-llm-gateway/), packaging routing, fallback, caching, and rate limiting into one shared service.*
+*Part of the [AI Infrastructure series]({{ site.baseurl }}/tags/ai-infra-series/) — next: building an internal LLM gateway, packaging routing, fallback, caching, and rate limiting into one shared service.*

@@ -85,4 +85,4 @@ The base container image used for code execution is itself part of your software
 
 ---
 
-*Part of the [AI Security series]({{ site.baseurl }}/tags/ai-security-series/) — next: [supply chain security for AI]({{ site.baseurl }}/posts/supply-chain-security-models-weights-datasets/), covering models, weights, and datasets specifically.*
+*Part of the [AI Security series]({{ site.baseurl }}/tags/ai-security-series/) — next: supply chain security for AI, covering models, weights, and datasets specifically.*

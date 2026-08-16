@@ -83,4 +83,4 @@ If a rollout needs to be reversed (a quality issue discovered post-launch), comm
 
 ---
 
-*Part of the [Cloud AI Platforms & Business of AI series]({{ site.baseurl }}/tags/cloud-business-series/) — next: [measuring user trust]({{ site.baseurl }}/posts/measuring-user-trust-ai-products/) in AI-powered products, the deeper metric this post gestured toward.*
+*Part of the [Cloud AI Platforms & Business of AI series]({{ site.baseurl }}/tags/cloud-business-series/) — next: measuring user trust in AI-powered products, the deeper metric this post gestured toward.*

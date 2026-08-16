@@ -93,4 +93,4 @@ Run this comparison directly on your actual task distribution before committing 
 
 ---
 
-*Part of the [Agentic Framework Deep Dives series]({{ site.baseurl }}/tags/deep-dive-series/) — next: [building a multi-agent debate system]({{ site.baseurl }}/posts/multi-agent-debate-system/), another approach to exploring multiple perspectives before committing to an answer.*
+*Part of the [Agentic Framework Deep Dives series]({{ site.baseurl }}/tags/deep-dive-series/) — next: building a multi-agent debate system, another approach to exploring multiple perspectives before committing to an answer.*

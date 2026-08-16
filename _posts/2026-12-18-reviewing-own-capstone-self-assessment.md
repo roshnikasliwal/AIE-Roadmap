@@ -90,4 +90,4 @@ This self-assessment habit — evaluation rigor, guardrails, honest documentatio
 
 ---
 
-*Part of the [Career series]({{ site.baseurl }}/tags/career-series/) — next: [deploying your capstone project for free]({{ site.baseurl }}/posts/deploying-capstone-project-free/).*
+*Part of the [Career series]({{ site.baseurl }}/tags/career-series/) — next: deploying your capstone project for free.*

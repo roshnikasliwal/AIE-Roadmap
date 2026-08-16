@@ -94,4 +94,4 @@ Tracking these metrics across new hires surfaces whether the onboarding process 
 
 ---
 
-*Part of the [Cloud AI Platforms & Business of AI series]({{ site.baseurl }}/tags/cloud-business-series/) — next: [documentation practices for AI systems]({{ site.baseurl }}/posts/documentation-practices-ai-systems/), the artifact this onboarding process depends on.*
+*Part of the [Cloud AI Platforms & Business of AI series]({{ site.baseurl }}/tags/cloud-business-series/) — next: documentation practices for AI systems, the artifact this onboarding process depends on.*

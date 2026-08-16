@@ -89,4 +89,4 @@ The most effective budget management isn't a monthly report — it's real-time v
 
 ---
 
-*Part of the [AI Infrastructure series]({{ site.baseurl }}/tags/ai-infra-series/) — next: [cost attribution]({{ site.baseurl }}/posts/cost-attribution-spend-team-feature/), the tracking infrastructure this budget process depends on.*
+*Part of the [AI Infrastructure series]({{ site.baseurl }}/tags/ai-infra-series/) — next: cost attribution, the tracking infrastructure this budget process depends on.*

@@ -97,4 +97,4 @@ def choose_vector_db(context: dict) -> str:
 
 ---
 
-*Part of the [Cloud AI Platforms & Business of AI series]({{ site.baseurl }}/tags/cloud-business-series/) — next: [serverless AI]({{ site.baseurl }}/posts/serverless-ai-lambda-cloud-functions/), running LLM workloads without managing servers at all.*
+*Part of the [Cloud AI Platforms & Business of AI series]({{ site.baseurl }}/tags/cloud-business-series/) — next: serverless AI, running LLM workloads without managing servers at all.*

@@ -95,4 +95,4 @@ Sustained high GPU utilization with growing queue depth is the direct input to t
 
 ---
 
-*Part of the [AI Infrastructure series]({{ site.baseurl }}/tags/ai-infra-series/) — next: [capacity planning for LLM traffic growth]({{ site.baseurl }}/posts/capacity-planning-llm-traffic-growth/), acting on this monitoring data proactively.*
+*Part of the [AI Infrastructure series]({{ site.baseurl }}/tags/ai-infra-series/) — next: capacity planning for LLM traffic growth, acting on this monitoring data proactively.*

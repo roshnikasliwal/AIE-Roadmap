@@ -95,4 +95,4 @@ A take-home assignment is, in miniature, a test of whether you'd actually apply 
 
 ---
 
-*Part of the [Career series]({{ site.baseurl }}/tags/career-series/) — next: [explaining LLM tradeoffs to non-technical stakeholders]({{ site.baseurl }}/posts/explaining-llm-tradeoffs-stakeholders/), a skill both interviews and real jobs demand.*
+*Part of the [Career series]({{ site.baseurl }}/tags/career-series/) — next: explaining LLM tradeoffs to non-technical stakeholders, a skill both interviews and real jobs demand.*

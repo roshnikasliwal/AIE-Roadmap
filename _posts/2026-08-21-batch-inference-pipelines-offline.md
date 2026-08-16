@@ -84,4 +84,4 @@ For workloads needing intermediate results to drive further processing decisions
 
 ---
 
-*Part of the [AI Infrastructure series]({{ site.baseurl }}/tags/ai-infra-series/) — next: [serving multiple LoRA adapters]({{ site.baseurl }}/posts/serving-multiple-lora-adapters-scale/) from one base model at production scale, extending May's serving post.*
+*Part of the [AI Infrastructure series]({{ site.baseurl }}/tags/ai-infra-series/) — next: serving multiple LoRA adapters from one base model at production scale, extending May's serving post.*

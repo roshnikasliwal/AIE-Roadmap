@@ -101,4 +101,4 @@ Feeding this into June's observability dashboards, broken down by MCP server, gi
 
 ---
 
-*Part of the [Agentic Framework Deep Dives series]({{ site.baseurl }}/tags/deep-dive-series/) — next: [composing agents from smaller, testable subagents]({{ site.baseurl }}/posts/composing-agents-testable-subagents/), a design pattern this gateway architecture supports directly.*
+*Part of the [Agentic Framework Deep Dives series]({{ site.baseurl }}/tags/deep-dive-series/) — next: composing agents from smaller, testable subagents, a design pattern this gateway architecture supports directly.*

@@ -89,4 +89,4 @@ Queue depth per stage is the event-driven equivalent of June's per-stage latency
 
 ---
 
-*Part of the [Agentic Framework Deep Dives series]({{ site.baseurl }}/tags/deep-dive-series/) — next: [building a workflow engine for agentic tasks]({{ site.baseurl }}/posts/building-workflow-engine-agentic-tasks/) from these primitives.*
+*Part of the [Agentic Framework Deep Dives series]({{ site.baseurl }}/tags/deep-dive-series/) — next: building a workflow engine for agentic tasks from these primitives.*

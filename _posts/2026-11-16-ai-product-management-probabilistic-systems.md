@@ -93,4 +93,4 @@ A spec for a probabilistic system shouldn't be treated as fixed at launch — fe
 
 ---
 
-*Part of the [Cloud AI Platforms & Business of AI series]({{ site.baseurl }}/tags/cloud-business-series/) — next: [structuring an AI platform team]({{ site.baseurl }}/posts/structuring-ai-platform-team/), the organizational structure that builds against specs like these.*
+*Part of the [Cloud AI Platforms & Business of AI series]({{ site.baseurl }}/tags/cloud-business-series/) — next: structuring an AI platform team, the organizational structure that builds against specs like these.*

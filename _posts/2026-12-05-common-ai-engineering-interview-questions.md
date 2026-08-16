@@ -99,4 +99,4 @@ Asking these signals genuine practitioner-level engagement with the field, not j
 
 ---
 
-*Part of the [Career series]({{ site.baseurl }}/tags/career-series/) — next: [take-home assignments]({{ site.baseurl }}/posts/take-home-assignments-what-interviewers-look-for/), what interviewers actually evaluate in a longer-form exercise.*
+*Part of the [Career series]({{ site.baseurl }}/tags/career-series/) — next: take-home assignments, what interviewers actually evaluate in a longer-form exercise.*

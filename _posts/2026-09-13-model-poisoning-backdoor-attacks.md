@@ -86,4 +86,4 @@ This is exactly the kind of risk that formal model risk management frameworks (l
 
 ---
 
-*Part of the [AI Security series]({{ site.baseurl }}/tags/ai-security-series/) — next: [red-teaming your own LLM application]({{ site.baseurl }}/posts/red-teaming-your-own-llm-application/), the proactive practice of finding these gaps before an attacker does.*
+*Part of the [AI Security series]({{ site.baseurl }}/tags/ai-security-series/) — next: red-teaming your own LLM application, the proactive practice of finding these gaps before an attacker does.*

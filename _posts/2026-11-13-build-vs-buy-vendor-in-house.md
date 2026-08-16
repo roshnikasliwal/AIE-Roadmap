@@ -95,4 +95,4 @@ This decision isn't permanent — following November 7's lock-in-cost-awareness,
 
 ---
 
-*Part of the [Cloud AI Platforms & Business of AI series]({{ site.baseurl }}/tags/cloud-business-series/) — next: [negotiating enterprise LLM API contracts]({{ site.baseurl }}/posts/negotiating-enterprise-llm-contracts/), for when "buy" is the answer.*
+*Part of the [Cloud AI Platforms & Business of AI series]({{ site.baseurl }}/tags/cloud-business-series/) — next: negotiating enterprise LLM API contracts, for when "buy" is the answer.*

@@ -102,4 +102,4 @@ For high, predictable volume, PTUs can be more cost-effective than pay-as-you-go
 
 ---
 
-*Part of the [Cloud AI Platforms & Business of AI series]({{ site.baseurl }}/tags/cloud-business-series/) — next: [Azure AI Foundry for agentic applications]({{ site.baseurl }}/posts/azure-ai-foundry-agentic-applications/).*
+*Part of the [Cloud AI Platforms & Business of AI series]({{ site.baseurl }}/tags/cloud-business-series/) — next: Azure AI Foundry for agentic applications.*

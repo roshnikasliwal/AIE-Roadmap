@@ -84,4 +84,4 @@ The whole roadmap in miniature: a build-vs-buy decision grounded in the November
 
 ---
 
-*Part of the [Cloud AI Platforms & Business of AI series]({{ site.baseurl }}/tags/cloud-business-series/) — next: [Case Study: automating support tickets with agents]({{ site.baseurl }}/posts/case-study-automating-support-tickets-agents/).*
+*Part of the [Cloud AI Platforms & Business of AI series]({{ site.baseurl }}/tags/cloud-business-series/) — next: Case Study: automating support tickets with agents.*

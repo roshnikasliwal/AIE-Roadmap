@@ -88,4 +88,4 @@ The goal isn't to "finish" learning AI engineering — this field will keep evol
 
 ---
 
-*Part of the [Career series]({{ site.baseurl }}/tags/career-series/) — next: [reading papers efficiently]({{ site.baseurl }}/posts/reading-papers-efficiently-practicing-engineer/), a specific skill within this broader practice.*
+*Part of the [Career series]({{ site.baseurl }}/tags/career-series/) — next: reading papers efficiently, a specific skill within this broader practice.*

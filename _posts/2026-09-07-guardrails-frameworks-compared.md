@@ -93,4 +93,4 @@ Apply June's evaluation discipline directly — build a test set covering both k
 
 ---
 
-*Part of the [AI Security series]({{ site.baseurl }}/tags/ai-security-series/) — next: [content moderation for user-generated prompts]({{ site.baseurl }}/posts/content-moderation-user-generated-prompts/), a specific application of these frameworks.*
+*Part of the [AI Security series]({{ site.baseurl }}/tags/ai-security-series/) — next: content moderation for user-generated prompts, a specific application of these frameworks.*

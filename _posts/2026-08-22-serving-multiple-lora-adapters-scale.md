@@ -89,4 +89,4 @@ Extend June's dashboard with per-adapter breakdowns — quality score, latency, 
 
 ---
 
-*Part of the [AI Infrastructure series]({{ site.baseurl }}/tags/ai-infra-series/) — next: [edge deployment]({{ site.baseurl }}/posts/edge-deployment-small-models-device/), running models with no server round-trip at all.*
+*Part of the [AI Infrastructure series]({{ site.baseurl }}/tags/ai-infra-series/) — next: edge deployment, running models with no server round-trip at all.*

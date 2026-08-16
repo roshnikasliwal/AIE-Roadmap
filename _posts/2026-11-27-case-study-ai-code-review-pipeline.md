@@ -91,4 +91,4 @@ A tool where the highest-value design decision was restraint — suppressing low
 
 ---
 
-*Part of the [Cloud AI Platforms & Business of AI series]({{ site.baseurl }}/tags/cloud-business-series/) — next: [Case Study: a voice-driven internal assistant]({{ site.baseurl }}/posts/case-study-voice-driven-internal-assistant/), the final case study.*
+*Part of the [Cloud AI Platforms & Business of AI series]({{ site.baseurl }}/tags/cloud-business-series/) — next: Case Study: a voice-driven internal assistant, the final case study.*

@@ -112,4 +112,4 @@ Every organization's specific priorities differ — a startup optimizing for spe
 
 ---
 
-*Part of the [Cloud AI Platforms & Business of AI series]({{ site.baseurl }}/tags/cloud-business-series/) — closing tomorrow with [the business case for investing in AI observability]({{ site.baseurl }}/posts/business-case-ai-observability-investment/).*
+*Part of the [Cloud AI Platforms & Business of AI series]({{ site.baseurl }}/tags/cloud-business-series/) — closing tomorrow with the business case for investing in AI observability.*

@@ -87,4 +87,4 @@ Beyond per-request moderation, track patterns across a user's request history �
 
 ---
 
-*Part of the [AI Security series]({{ site.baseurl }}/tags/ai-security-series/) — next: [output filtering]({{ site.baseurl }}/posts/output-filtering-unsafe-model-responses/), catching what gets through despite input moderation.*
+*Part of the [AI Security series]({{ site.baseurl }}/tags/ai-security-series/) — next: output filtering, catching what gets through despite input moderation.*

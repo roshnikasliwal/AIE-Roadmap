@@ -108,4 +108,4 @@ Because routing logic is plain Python, it's directly unit-testable without any L
 
 ---
 
-*Part of the [Agentic Framework Deep Dives series]({{ site.baseurl }}/tags/deep-dive-series/) — next: [AutoGen deep dive on custom agents and termination conditions]({{ site.baseurl }}/posts/autogen-deep-dive-custom-agents-termination/).*
+*Part of the [Agentic Framework Deep Dives series]({{ site.baseurl }}/tags/deep-dive-series/) — next: AutoGen deep dive on custom agents and termination conditions.*

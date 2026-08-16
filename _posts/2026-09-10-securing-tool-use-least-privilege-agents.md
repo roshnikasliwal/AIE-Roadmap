@@ -91,4 +91,4 @@ For every agent built across March and April's series, this is worth a dedicated
 
 ---
 
-*Part of the [AI Security series]({{ site.baseurl }}/tags/ai-security-series/) — next: [sandboxing code execution]({{ site.baseurl }}/posts/sandboxing-code-execution-security/), a specific high-risk tool category deserving its own security-focused treatment.*
+*Part of the [AI Security series]({{ site.baseurl }}/tags/ai-security-series/) — next: sandboxing code execution, a specific high-risk tool category deserving its own security-focused treatment.*

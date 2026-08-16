@@ -121,4 +121,4 @@ This connects directly back to this month's disaster recovery post — infrastru
 
 ---
 
-*Part of the [AI Infrastructure series]({{ site.baseurl }}/tags/ai-infra-series/) — next: [monitoring GPU utilization and memory fragmentation]({{ site.baseurl }}/posts/monitoring-gpu-utilization-fragmentation/), the operational layer on top of this provisioned infrastructure.*
+*Part of the [AI Infrastructure series]({{ site.baseurl }}/tags/ai-infra-series/) — next: monitoring GPU utilization and memory fragmentation, the operational layer on top of this provisioned infrastructure.*

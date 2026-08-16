@@ -79,4 +79,4 @@ Anyone writing confidently about exactly what AI engineering will look like in a
 
 ---
 
-*Part of the [Career series]({{ site.baseurl }}/tags/career-series/) — next: [building your 2027 learning plan]({{ site.baseurl }}/posts/building-2027-learning-plan/), turning this forward-looking reasoning into a concrete personal plan.*
+*Part of the [Career series]({{ site.baseurl }}/tags/career-series/) — next: building your 2027 learning plan, turning this forward-looking reasoning into a concrete personal plan.*

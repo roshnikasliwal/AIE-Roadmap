@@ -86,4 +86,4 @@ RAG is the foundational pattern this entire roadmap builds from — March's seri
 
 ---
 
-*Part of the [Career series]({{ site.baseurl }}/tags/career-series/) — next: [Capstone 2: a multi-agent research assistant]({{ site.baseurl }}/posts/capstone-2-multi-agent-research-assistant/).*
+*Part of the [Career series]({{ site.baseurl }}/tags/career-series/) — next: Capstone 2: a multi-agent research assistant.*

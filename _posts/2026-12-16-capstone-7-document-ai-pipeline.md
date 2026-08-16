@@ -100,4 +100,4 @@ Document processing is one of the most common, concretely valuable real-world AI
 
 ---
 
-*Part of the [Career series]({{ site.baseurl }}/tags/career-series/) — next: [Capstone 8: a secure agentic coding assistant]({{ site.baseurl }}/posts/capstone-8-secure-agentic-coding-assistant/), the final and most comprehensive capstone.*
+*Part of the [Career series]({{ site.baseurl }}/tags/career-series/) — next: Capstone 8: a secure agentic coding assistant, the final and most comprehensive capstone.*

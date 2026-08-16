@@ -112,4 +112,4 @@ Being able to walk through a genuine before/after fine-tuning comparison, with r
 
 ---
 
-*Part of the [Career series]({{ site.baseurl }}/tags/career-series/) — next: [Capstone 5: an observability dashboard]({{ site.baseurl }}/posts/capstone-5-observability-dashboard/).*
+*Part of the [Career series]({{ site.baseurl }}/tags/career-series/) — next: Capstone 5: an observability dashboard.*

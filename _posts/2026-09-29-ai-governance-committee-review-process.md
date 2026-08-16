@@ -103,4 +103,4 @@ A small team might implement this as a lightweight weekly sync between a handful
 
 ---
 
-*Part of the [AI Security series]({{ site.baseurl }}/tags/ai-security-series/) — closing tomorrow with [a complete AI security checklist for production launch]({{ site.baseurl }}/posts/complete-ai-security-checklist-launch/) tying the entire month together.*
+*Part of the [AI Security series]({{ site.baseurl }}/tags/ai-security-series/) — closing tomorrow with a complete AI security checklist for production launch tying the entire month together.*

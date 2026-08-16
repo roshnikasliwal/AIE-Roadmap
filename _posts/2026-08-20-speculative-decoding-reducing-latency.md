@@ -68,4 +68,4 @@ Speculative decoding composes with continuous batching, quantization, and the ot
 
 ---
 
-*Part of the [AI Infrastructure series]({{ site.baseurl }}/tags/ai-infra-series/) — next: [batch inference pipelines for offline workloads]({{ site.baseurl }}/posts/batch-inference-pipelines-offline/), where the throughput-optimized side of this month's tradeoffs takes priority.*
+*Part of the [AI Infrastructure series]({{ site.baseurl }}/tags/ai-infra-series/) — next: batch inference pipelines for offline workloads, where the throughput-optimized side of this month's tradeoffs takes priority.*

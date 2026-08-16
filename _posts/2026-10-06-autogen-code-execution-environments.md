@@ -109,4 +109,4 @@ Before shipping any AutoGen deployment with code execution enabled: Docker execu
 
 ---
 
-*Part of the [Agentic Framework Deep Dives series]({{ site.baseurl }}/tags/deep-dive-series/) — next: [DSPy deep dive on multi-stage pipelines]({{ site.baseurl }}/posts/dspy-deep-dive-multi-stage-pipeline/).*
+*Part of the [Agentic Framework Deep Dives series]({{ site.baseurl }}/tags/deep-dive-series/) — next: DSPy deep dive on multi-stage pipelines.*

@@ -91,4 +91,4 @@ Treat capacity planning as a recurring process (monthly or quarterly, aligned to
 
 ---
 
-*Part of the [AI Infrastructure series]({{ site.baseurl }}/tags/ai-infra-series/) — next: [zero-downtime model upgrades]({{ site.baseurl }}/posts/zero-downtime-model-upgrades/), executing a capacity or model change without disrupting service.*
+*Part of the [AI Infrastructure series]({{ site.baseurl }}/tags/ai-infra-series/) — next: zero-downtime model upgrades, executing a capacity or model change without disrupting service.*

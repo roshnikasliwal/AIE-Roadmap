@@ -101,4 +101,4 @@ Add this explicitly to April's tool-design checklist — every new tool with sid
 
 ---
 
-*Part of the [Agentic Framework Deep Dives series]({{ site.baseurl }}/tags/deep-dive-series/) — next: [long-term memory systems]({{ site.baseurl }}/posts/long-term-memory-vector-stores-knowledge-graphs/), comparing two fundamentally different approaches.*
+*Part of the [Agentic Framework Deep Dives series]({{ site.baseurl }}/tags/deep-dive-series/) — next: long-term memory systems, comparing two fundamentally different approaches.*

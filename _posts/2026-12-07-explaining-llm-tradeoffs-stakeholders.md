@@ -90,4 +90,4 @@ This mirrors November 22's user-trust dynamics exactly, applied to internal stak
 
 ---
 
-*Part of the [Career series]({{ site.baseurl }}/tags/career-series/) — next: [writing a technical blog to build your AI engineering brand]({{ site.baseurl }}/posts/technical-blog-ai-engineering-brand/).*
+*Part of the [Career series]({{ site.baseurl }}/tags/career-series/) — next: writing a technical blog to build your AI engineering brand.*

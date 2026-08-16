@@ -87,4 +87,4 @@ None of this replaces qualified legal and compliance review specific to your org
 
 ---
 
-*Part of the [AI Security series]({{ site.baseurl }}/tags/ai-security-series/) — next: [SOC 2 and AI]({{ site.baseurl }}/posts/soc2-and-ai-what-auditors-look-for/), a broader compliance framework relevant beyond any single industry.*
+*Part of the [AI Security series]({{ site.baseurl }}/tags/ai-security-series/) — next: SOC 2 and AI, a broader compliance framework relevant beyond any single industry.*

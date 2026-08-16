@@ -95,4 +95,4 @@ Nearly every post from March through November contributes a piece: the agent arc
 
 ---
 
-*Part of the [Cloud AI Platforms & Business of AI series]({{ site.baseurl }}/tags/cloud-business-series/) — next: [Case Study: an AI code review pipeline]({{ site.baseurl }}/posts/case-study-ai-code-review-pipeline/).*
+*Part of the [Cloud AI Platforms & Business of AI series]({{ site.baseurl }}/tags/cloud-business-series/) — next: Case Study: an AI code review pipeline.*

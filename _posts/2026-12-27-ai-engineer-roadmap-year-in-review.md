@@ -75,4 +75,4 @@ If you're reading this having worked through the whole roadmap, going back to re
 
 ---
 
-*Part of the [Career series]({{ site.baseurl }}/tags/career-series/) — next: [where AI engineering is headed]({{ site.baseurl }}/posts/where-ai-engineering-headed-2027/), looking forward rather than back.*
+*Part of the [Career series]({{ site.baseurl }}/tags/career-series/) — next: where AI engineering is headed, looking forward rather than back.*

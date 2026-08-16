@@ -102,4 +102,4 @@ This level of structure pays off for genuinely complex reasoning tasks where a s
 
 ---
 
-*Part of the [Agentic Framework Deep Dives series]({{ site.baseurl }}/tags/deep-dive-series/) — next: [DSPy custom metrics and teleprompters]({{ site.baseurl }}/posts/dspy-custom-metrics-teleprompters/) in depth.*
+*Part of the [Agentic Framework Deep Dives series]({{ site.baseurl }}/tags/deep-dive-series/) — next: DSPy custom metrics and teleprompters in depth.*

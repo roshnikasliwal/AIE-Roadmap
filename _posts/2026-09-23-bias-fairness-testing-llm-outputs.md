@@ -96,4 +96,4 @@ Passing a bias test suite reduces but doesn't eliminate the risk of biased outco
 
 ---
 
-*Part of the [AI Security series]({{ site.baseurl }}/tags/ai-security-series/) — next: [explainability]({{ site.baseurl }}/posts/explainability-why-did-model-say-that/), a related capability that bias investigations often depend on directly.*
+*Part of the [AI Security series]({{ site.baseurl }}/tags/ai-security-series/) — next: explainability, a related capability that bias investigations often depend on directly.*

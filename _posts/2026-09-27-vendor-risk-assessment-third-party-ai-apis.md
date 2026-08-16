@@ -96,4 +96,4 @@ Vendor terms and practices change over time — a periodic re-review (tied to th
 
 ---
 
-*Part of the [AI Security series]({{ site.baseurl }}/tags/ai-security-series/) — next: [incident response planning]({{ site.baseurl }}/posts/incident-response-planning-ai-security/), for when a risk from this month's series materializes despite the mitigations.*
+*Part of the [AI Security series]({{ site.baseurl }}/tags/ai-security-series/) — next: incident response planning, for when a risk from this month's series materializes despite the mitigations.*

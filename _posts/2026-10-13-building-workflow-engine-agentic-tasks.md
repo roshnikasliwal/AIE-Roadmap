@@ -124,4 +124,4 @@ Testing crash-and-resume behavior explicitly, the same discipline as October's c
 
 ---
 
-*Part of the [Agentic Framework Deep Dives series]({{ site.baseurl }}/tags/deep-dive-series/) — next: [Agent-to-Agent (A2A) protocol deep dive]({{ site.baseurl }}/posts/a2a-protocol-deep-dive/), extending April's introduction.*
+*Part of the [Agentic Framework Deep Dives series]({{ site.baseurl }}/tags/deep-dive-series/) — next: Agent-to-Agent (A2A) protocol deep dive, extending April's introduction.*

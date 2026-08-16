@@ -105,4 +105,4 @@ The managed Knowledge Base trades March's full pipeline control (custom chunking
 
 ---
 
-*Part of the [Cloud AI Platforms & Business of AI series]({{ site.baseurl }}/tags/cloud-business-series/) — next: [Azure OpenAI Service]({{ site.baseurl }}/posts/azure-openai-service-deployment-enterprise/), the equivalent managed platform on Azure.*
+*Part of the [Cloud AI Platforms & Business of AI series]({{ site.baseurl }}/tags/cloud-business-series/) — next: Azure OpenAI Service, the equivalent managed platform on Azure.*

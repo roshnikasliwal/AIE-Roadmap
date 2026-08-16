@@ -82,4 +82,4 @@ A technically correct architecture that's recited without the reasoning, the cla
 
 ---
 
-*Part of the [Career series]({{ site.baseurl }}/tags/career-series/) — next: [designing an agentic system in a whiteboard interview]({{ site.baseurl }}/posts/designing-agentic-system-whiteboard-interview/), the equivalent exercise for agents.*
+*Part of the [Career series]({{ site.baseurl }}/tags/career-series/) — next: designing an agentic system in a whiteboard interview, the equivalent exercise for agents.*

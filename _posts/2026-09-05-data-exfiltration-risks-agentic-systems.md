@@ -81,4 +81,4 @@ Audit every agent from March and April's series against this specific risk — t
 
 ---
 
-*Part of the [AI Security series]({{ site.baseurl }}/tags/ai-security-series/) — next: [PII detection and redaction]({{ site.baseurl }}/posts/pii-detection-redaction-llm-pipelines/), reducing what sensitive data is even exposed to exfiltrate in the first place.*
+*Part of the [AI Security series]({{ site.baseurl }}/tags/ai-security-series/) — next: PII detection and redaction, reducing what sensitive data is even exposed to exfiltrate in the first place.*

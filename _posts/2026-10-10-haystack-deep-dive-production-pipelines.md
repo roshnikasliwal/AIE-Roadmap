@@ -98,4 +98,4 @@ Haystack's strength is retrieval-and-generation pipelines with a need for precis
 
 ---
 
-*Part of the [Agentic Framework Deep Dives series]({{ site.baseurl }}/tags/deep-dive-series/) — next: [Temporal for AI]({{ site.baseurl }}/posts/temporal-durable-execution-agents/), durable execution for agents that run far longer than a typical request.*
+*Part of the [Agentic Framework Deep Dives series]({{ site.baseurl }}/tags/deep-dive-series/) — next: Temporal for AI, durable execution for agents that run far longer than a typical request.*

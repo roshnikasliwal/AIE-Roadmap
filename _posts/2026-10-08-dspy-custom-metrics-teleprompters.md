@@ -102,4 +102,4 @@ Apply May's experiment-tracking discipline (Weights & Biases) directly to DSPy o
 
 ---
 
-*Part of the [Agentic Framework Deep Dives series]({{ site.baseurl }}/tags/deep-dive-series/) — next: [Semantic Kernel deep dive on planners and plugins]({{ site.baseurl }}/posts/semantic-kernel-deep-dive-planners-plugins/).*
+*Part of the [Agentic Framework Deep Dives series]({{ site.baseurl }}/tags/deep-dive-series/) — next: Semantic Kernel deep dive on planners and plugins.*

@@ -79,4 +79,4 @@ The technical patterns from this whole month — PII detection and redaction, ac
 
 ---
 
-*Part of the [AI Security series]({{ site.baseurl }}/tags/ai-security-series/) — next: [HIPAA-compliant AI in healthcare applications]({{ site.baseurl }}/posts/hipaa-compliant-ai-healthcare/), a domain-specific compliance framework with its own distinct requirements.*
+*Part of the [AI Security series]({{ site.baseurl }}/tags/ai-security-series/) — next: HIPAA-compliant AI in healthcare applications, a domain-specific compliance framework with its own distinct requirements.*

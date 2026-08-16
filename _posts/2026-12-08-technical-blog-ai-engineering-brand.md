@@ -83,4 +83,4 @@ Writing well and consistently is genuinely difficult and takes real time away fr
 
 ---
 
-*Part of the [Career series]({{ site.baseurl }}/tags/career-series/) — next: [contributing to open-source AI projects]({{ site.baseurl }}/posts/contributing-open-source-ai-projects/), another high-leverage visibility and learning activity.*
+*Part of the [Career series]({{ site.baseurl }}/tags/career-series/) — next: contributing to open-source AI projects, another high-leverage visibility and learning activity.*

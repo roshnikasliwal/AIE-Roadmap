@@ -104,4 +104,4 @@ Apply June's tracing and cost-attribution discipline directly — serverless fun
 
 ---
 
-*Part of the [Cloud AI Platforms & Business of AI series]({{ site.baseurl }}/tags/cloud-business-series/) — next: [cost modeling for AI products]({{ site.baseurl }}/posts/cost-modeling-ai-products-framework/), shifting from infrastructure to the business layer.*
+*Part of the [Cloud AI Platforms & Business of AI series]({{ site.baseurl }}/tags/cloud-business-series/) — next: cost modeling for AI products, shifting from infrastructure to the business layer.*

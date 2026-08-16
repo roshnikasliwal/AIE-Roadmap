@@ -84,4 +84,4 @@ Build a test suite of known injection techniques and run it against every prompt
 
 ---
 
-*Part of the [AI Security series]({{ site.baseurl }}/tags/ai-security-series/) — next: [indirect prompt injection]({{ site.baseurl }}/posts/indirect-prompt-injection-tools-documents/), the harder variant where the attacker never talks to the model directly.*
+*Part of the [AI Security series]({{ site.baseurl }}/tags/ai-security-series/) — next: indirect prompt injection, the harder variant where the attacker never talks to the model directly.*

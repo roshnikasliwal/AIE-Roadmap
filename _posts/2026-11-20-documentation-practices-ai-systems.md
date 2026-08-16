@@ -97,4 +97,4 @@ The most effective practice is simply making documentation updates part of the s
 
 ---
 
-*Part of the [Cloud AI Platforms & Business of AI series]({{ site.baseurl }}/tags/cloud-business-series/) — next: [change management for rolling out AI features]({{ site.baseurl }}/posts/change-management-ai-features-users/), where documentation quality directly affects rollout success.*
+*Part of the [Cloud AI Platforms & Business of AI series]({{ site.baseurl }}/tags/cloud-business-series/) — next: change management for rolling out AI features, where documentation quality directly affects rollout success.*

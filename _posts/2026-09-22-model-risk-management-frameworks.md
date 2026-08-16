@@ -96,4 +96,4 @@ The written risk assessment itself — not just the underlying technical control
 
 ---
 
-*Part of the [AI Security series]({{ site.baseurl }}/tags/ai-security-series/) — next: [bias and fairness testing]({{ site.baseurl }}/posts/bias-fairness-testing-llm-outputs/), one of the risk categories this framework tracks in depth.*
+*Part of the [AI Security series]({{ site.baseurl }}/tags/ai-security-series/) — next: bias and fairness testing, one of the risk categories this framework tracks in depth.*

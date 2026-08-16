@@ -94,4 +94,4 @@ Ultimately, this cost model exists to answer one question for any AI feature: is
 
 ---
 
-*Part of the [Cloud AI Platforms & Business of AI series]({{ site.baseurl }}/tags/cloud-business-series/) — next: [pricing your AI product]({{ site.baseurl }}/posts/pricing-ai-product-per-seat-usage/), the revenue side of this same equation.*
+*Part of the [Cloud AI Platforms & Business of AI series]({{ site.baseurl }}/tags/cloud-business-series/) — next: pricing your AI product, the revenue side of this same equation.*

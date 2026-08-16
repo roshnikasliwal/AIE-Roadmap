@@ -116,4 +116,4 @@ Build a golden set specifically of multi-hop questions with known-correct answer
 
 ---
 
-*Part of the [Agentic Framework Deep Dives series]({{ site.baseurl }}/tags/deep-dive-series/) — next: [GraphRAG]({{ site.baseurl }}/posts/graphrag-knowledge-graphs-retrieval/), combining this with retrieval directly.*
+*Part of the [Agentic Framework Deep Dives series]({{ site.baseurl }}/tags/deep-dive-series/) — next: GraphRAG, combining this with retrieval directly.*

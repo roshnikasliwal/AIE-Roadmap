@@ -104,4 +104,4 @@ This project deliberately combines the highest-density set of this roadmap's thr
 
 ---
 
-*Part of the [Career series]({{ site.baseurl }}/tags/career-series/) — next: [reviewing your own capstone]({{ site.baseurl }}/posts/reviewing-own-capstone-self-assessment/), a full self-assessment checklist for whichever capstones you completed.*
+*Part of the [Career series]({{ site.baseurl }}/tags/career-series/) — next: reviewing your own capstone, a full self-assessment checklist for whichever capstones you completed.*

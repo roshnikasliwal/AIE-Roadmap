@@ -102,4 +102,4 @@ def should_be_separate_service(agent: dict) -> bool:
 
 ---
 
-*Part of the [Agentic Framework Deep Dives series]({{ site.baseurl }}/tags/deep-dive-series/) — next: [versioning prompts and agent configurations]({{ site.baseurl }}/posts/versioning-prompts-agent-configurations/), a practice every service in this architecture needs.*
+*Part of the [Agentic Framework Deep Dives series]({{ site.baseurl }}/tags/deep-dive-series/) — next: versioning prompts and agent configurations, a practice every service in this architecture needs.*

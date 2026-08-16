@@ -86,4 +86,4 @@ A knowledge base built consistently over years becomes a genuinely irreplaceable
 
 ---
 
-*Part of the [Career series]({{ site.baseurl }}/tags/career-series/) — next: [mentoring others through the AI Engineer Roadmap]({{ site.baseurl }}/posts/mentoring-others-ai-engineer-roadmap/).*
+*Part of the [Career series]({{ site.baseurl }}/tags/career-series/) — next: mentoring others through the AI Engineer Roadmap.*

@@ -83,4 +83,4 @@ The EU AI Act's implementation timeline phases in different obligations over sev
 
 ---
 
-*Part of the [AI Security series]({{ site.baseurl }}/tags/ai-security-series/) — next: [model risk management frameworks]({{ site.baseurl }}/posts/model-risk-management-frameworks/), the systematic practice several of this month's regulatory frameworks point back to.*
+*Part of the [AI Security series]({{ site.baseurl }}/tags/ai-security-series/) — next: model risk management frameworks, the systematic practice several of this month's regulatory frameworks point back to.*

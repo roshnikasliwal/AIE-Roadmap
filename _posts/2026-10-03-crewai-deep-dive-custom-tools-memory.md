@@ -115,4 +115,4 @@ Given September's security series, any persistent memory storing entity informat
 
 ---
 
-*Part of the [Agentic Framework Deep Dives series]({{ site.baseurl }}/tags/deep-dive-series/) — next: [CrewAI Flows for deterministic control]({{ site.baseurl }}/posts/crewai-flows-deterministic-control/), when you need more precision than the standard process types offer.*
+*Part of the [Agentic Framework Deep Dives series]({{ site.baseurl }}/tags/deep-dive-series/) — next: CrewAI Flows for deterministic control, when you need more precision than the standard process types offer.*

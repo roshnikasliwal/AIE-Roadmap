@@ -85,4 +85,4 @@ Jailbreak techniques evolve continuously as new ones are discovered and provider
 
 ---
 
-*Part of the [AI Security series]({{ site.baseurl }}/tags/ai-security-series/) — next: [data exfiltration risks in agentic systems]({{ site.baseurl }}/posts/data-exfiltration-risks-agentic-systems/), a specific high-stakes consequence when injection or jailbreak defenses fail.*
+*Part of the [AI Security series]({{ site.baseurl }}/tags/ai-security-series/) — next: data exfiltration risks in agentic systems, a specific high-stakes consequence when injection or jailbreak defenses fail.*

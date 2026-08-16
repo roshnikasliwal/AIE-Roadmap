@@ -92,4 +92,4 @@ An open-source contribution history is a natural complement to December 1's port
 
 ---
 
-*Part of the [Career series]({{ site.baseurl }}/tags/career-series/) — next, eight capstone projects begin tomorrow, starting with [Capstone 1: a production RAG chatbot]({{ site.baseurl }}/posts/capstone-1-production-rag-chatbot/).*
+*Part of the [Career series]({{ site.baseurl }}/tags/career-series/) — next, eight capstone projects begin tomorrow, starting with Capstone 1: a production RAG chatbot.*

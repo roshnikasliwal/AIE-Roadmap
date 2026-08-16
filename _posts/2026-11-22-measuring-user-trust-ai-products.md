@@ -93,4 +93,4 @@ A sustained gap between measured quality (June's golden-set pass rate) and measu
 
 ---
 
-*Part of the [Cloud AI Platforms & Business of AI series]({{ site.baseurl }}/tags/cloud-business-series/) — next: [handling AI feature failures gracefully in the UI]({{ site.baseurl }}/posts/handling-ai-failures-gracefully-ui/), the design layer that directly shapes these trust dynamics.*
+*Part of the [Cloud AI Platforms & Business of AI series]({{ site.baseurl }}/tags/cloud-business-series/) — next: handling AI feature failures gracefully in the UI, the design layer that directly shapes these trust dynamics.*

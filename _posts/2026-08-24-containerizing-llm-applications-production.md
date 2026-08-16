@@ -107,4 +107,4 @@ Beyond standard container vulnerability scanning, verify model weight provenance
 
 ---
 
-*Part of the [AI Infrastructure series]({{ site.baseurl }}/tags/ai-infra-series/) — next: [infrastructure as code with Terraform]({{ site.baseurl }}/posts/infrastructure-as-code-terraform-ai/), managing everything this month has covered declaratively.*
+*Part of the [AI Infrastructure series]({{ site.baseurl }}/tags/ai-infra-series/) — next: infrastructure as code with Terraform, managing everything this month has covered declaratively.*

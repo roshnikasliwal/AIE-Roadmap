@@ -102,4 +102,4 @@ Foundry's agent service earns its adoption when your organization wants Azure-na
 
 ---
 
-*Part of the [Cloud AI Platforms & Business of AI series]({{ site.baseurl }}/tags/cloud-business-series/) — next: [Google Vertex AI]({{ site.baseurl }}/posts/google-vertex-ai-models-grounding-agents/), the third major cloud platform.*
+*Part of the [Cloud AI Platforms & Business of AI series]({{ site.baseurl }}/tags/cloud-business-series/) — next: Google Vertex AI, the third major cloud platform.*

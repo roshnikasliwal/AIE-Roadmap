@@ -91,4 +91,4 @@ As with every compliance-adjacent practice this month, the documented policy its
 
 ---
 
-*Part of the [AI Security series]({{ site.baseurl }}/tags/ai-security-series/) — next: [vendor risk assessment]({{ site.baseurl }}/posts/vendor-risk-assessment-third-party-ai-apis/), applying similar rigor to the providers this data flows through.*
+*Part of the [AI Security series]({{ site.baseurl }}/tags/ai-security-series/) — next: vendor risk assessment, applying similar rigor to the providers this data flows through.*

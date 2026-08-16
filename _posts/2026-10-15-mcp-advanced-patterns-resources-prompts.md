@@ -118,4 +118,4 @@ async def build_context_from_mcp_server(client: MCPClient, task: str) -> list[di
 
 ---
 
-*Part of the [Agentic Framework Deep Dives series]({{ site.baseurl }}/tags/deep-dive-series/) — next: [building an MCP gateway for multiple servers]({{ site.baseurl }}/posts/mcp-gateway-multiple-servers/), managing many MCP servers as unified infrastructure.*
+*Part of the [Agentic Framework Deep Dives series]({{ site.baseurl }}/tags/deep-dive-series/) — next: building an MCP gateway for multiple servers, managing many MCP servers as unified infrastructure.*
